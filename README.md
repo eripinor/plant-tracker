@@ -40,6 +40,43 @@ Si el poto del salón se hubiera regado el día 26, el siguiente aviso habría p
 
 Para anotar los siguientes riegos, pulsa **Registrar riego** en la ficha o **Registrar** en el aviso. El calendario propone la fecha de hoy y permite elegir un día anterior. Al pulsar **Guardar riego**, se actualizan el aviso y el orden de la colección.
 
+## Tu planta en pixel art
+
+Como parte de la personalización de Plant Tracker, se ha explorado el uso de inteligencia artificial generativa para transformar fotografías de plantas reales en ilustraciones pixel art de 16 bits, manteniendo las características propias de cada ejemplar y la coherencia visual con la aplicación.
+
+Para ello, se ha utilizado ChatGPT junto con un prompt diseñado para conservar la morfología, los colores y los detalles distintivos de cada planta, siguiendo una estética inspirada en los videojuegos retro.
+
+Si quieres crear tu propia colección de plantas pixeladas, puedes adjuntar una fotografía de cada ejemplar en ChatGPT y utilizar el siguiente prompt. Una vez generada la ilustración, podrás descargarla e incorporarla a la ficha correspondiente desde el apartado **Fotografía**.
+
+**Prompt**
+Convierte la planta de la fotografía en un icono de pixel art
+de 16 bits para un videojuego retro de jardinería.
+Conserva la silueta, las proporciones, los colores y los
+rasgos característicos de la planta original.
+*ESTILO ARTÍSTICO*
+- Pixel art de 16 bits.
+- Píxeles cuadrados claramente visibles.
+- Bordes escalonados.
+- Entre 3 y 5 tonalidades por material.
+- Iluminación desde la esquina superior izquierda.
+- Contornos verde bosque oscuro.
+- Sin degradados ni desenfoques.
+- Estética de videojuego retro acogedor.
+*MACETA*
+- Barro gris cálido con borde ancho y base estrecha.
+- Tierra oscura con pequeños detalles de perlita.
+- Debe ocupar aproximadamente un tercio de la altura total.
+*COMPOSICIÓN*
+- Vista frontal ligeramente elevada.
+- Planta completa y centrada.
+- Margen libre alrededor de la ilustración.
+- Elimina cualquier objeto ajeno a la planta.
+- Sin textos, sombras exteriores ni elementos decorativos.
+*FORMATO*
+- PNG de 512 × 512 píxeles.
+- Fondo completamente transparente.
+- Diseño reconocible incluso a 80 × 80 píxeles.*
+
 ## Datos y copias de seguridad
 
 Se ha utilizado **IndexedDB** para guardar las fichas y las fotografías en el navegador. Cada persona que abra la aplicación en su dispositivo tendrá su propia colección.
