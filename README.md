@@ -2,11 +2,9 @@
 
 ![Plant Tracker entre dos baldas de madera con seis plantas en pixel art y un cactus con una flor rosa](referencias/portada.png)
 
-¿Ya se ha regado el poto del salón? ¿Le tocaba hoy al de la cocina? Si el último riego se retrasó dos días, ¿cuándo será el siguiente?
-
 **Plant Tracker** es un diario de riego pensado para consultar desde el móvil qué plantas necesitan atención y anotar cuándo se han regado. Cada ejemplar tiene su propia ficha, incluso cuando hay varias plantas de la misma especie.
 
-[🪴 Cómo abrir la aplicación](#desarrollo-y-comprobaciones)
+[🪴 Abrir la aplicación](https://eripinor.github.io/plant-tracker/)
 
 ## El proyecto de clase
 
@@ -50,7 +48,7 @@ Se ha utilizado **IndexedDB** para guardar las fichas y las fotografías en el n
 | :---: | :---: |
 | [<img src="referencias/copia.png" width="290" alt="Botones para exportar e importar la colección">](referencias/copia.png) | [<img src="referencias/importar.png" width="290" alt="Importación de una copia de dos plantas con opciones para añadir, reemplazar o cancelar">](referencias/importar.png) |
 
-**Los datos no se sincronizan entre dispositivos.** Para cambiar de móvil o pasar de la dirección local a la web publicada, guarda primero una copia desde el navegador en el que ya tienes las plantas.
+**Los datos no se sincronizan entre dispositivos.** Si cambias de móvil, exporta la colección desde el navegador en el que guardaste tus plantas e importa la copia en el nuevo dispositivo.
 
 | Opción | Para qué sirve |
 | --- | --- |
@@ -70,15 +68,9 @@ Conviene conservar el archivo JSON en un lugar privado porque incluye las fotogr
 
 ## Desarrollo y comprobaciones
 
-Se han reunido **HTML, CSS y JavaScript** en un único archivo, `index.html`, sin dependencias externas ni compilación. La cabecera y los iconos se han dibujado en **SVG**. Las imágenes de `referencias/` se han utilizado para ilustrar este documento.
-
-Para probar la aplicación en el ordenador, abre `index.html` en un navegador moderno. También puedes ejecutar `python -m http.server 8000 --bind 127.0.0.1` desde la carpeta del proyecto y abrir [la página local](http://127.0.0.1:8000/).
+La aplicación se ha desarrollado con **HTML, CSS y JavaScript** y se ha publicado en **GitHub Pages**. La cabecera y los iconos se han dibujado en **SVG**. Las imágenes de `referencias/` se han utilizado para ilustrar este documento.
 
 Se ha revisado la interfaz en Chromium a 360, 390, 768 y 1280 píxeles de ancho. Con dos ejemplares de prueba se ha comprobado el cambio de orden después de registrar un riego, la conservación de la fecha al recargar y la importación de la misma copia dos veces sin duplicar las fichas.
-
-### Ajustes pendientes
-
-Queda por comprobar la orientación de las fotos tomadas con distintos móviles y la apertura de archivos HEIC en los navegadores que admitan ese formato.
 
 ## Próximas mejoras
 
