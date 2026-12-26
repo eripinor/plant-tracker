@@ -10,25 +10,23 @@
 
 Se ha desarrollado esta aplicación con **OpenCode** como parte del bootcamp de Python, análisis de datos e inteligencia artificial de **Upgrade Hub**. El ejercicio de clase ha consistido en crear una herramienta sencilla para resolver una necesidad del día a día.
 
-La idea surgió de una situación habitual. Es fácil recordar que se regaron varias macetas el domingo, pero unos días después cuesta saber cuáles quedaron pendientes. Si hay dos potos en casa, el nombre de la especie tampoco ayuda a distinguirlos.
+La idea surgió de una situación habitual. Es fácil recordar que se regaron varias macetas el domingo, pero unos días después cuesta saber cuáles quedaron pendientes. Y si hay dos hiedras en casa y solo has apuntado «he regado la hiedra», ¿cuál de las dos era?
 
-En cada ficha, el alias y la fotografía ayudan a reconocerlo, mientras que la fecha del último riego y la frecuencia elegida permiten calcular el siguiente aviso.
+En cada ficha, el alias y la imagen ayudan a reconocer el ejemplar, mientras que la fecha del último riego y la frecuencia elegida permiten calcular el siguiente aviso.
 
 ## Un recorrido por la aplicación
 
-| Inicio | Antes de regar | Después de regar |
-| :---: | :---: | :---: |
-| [![Inicio con el aviso de riego del poto del salón](referencias/inicio.png)](referencias/inicio.png) | [![El poto del salón tiene un riego previsto para hoy y el de la cocina para mañana](referencias/coleccion.png)](referencias/coleccion.png) | [![Tras registrar el riego del salón, el poto de la cocina ocupa el primer lugar](referencias/actualizado.png)](referencias/actualizado.png) |
+| Inicio y próximo riego | Fichas de la colección |
+| :---: | :---: |
+| [<img src="referencias/inicio.webp" width="320" alt="Inicio de Plant Tracker con siete ejemplares y el próximo riego de Lily previsto para el 29 de diciembre">](referencias/inicio.webp) | [<img src="referencias/plantas.png" width="320" alt="Fichas de Poison Ivy y Arwen con sus ilustraciones en pixel art y las fechas de riego">](referencias/plantas.png) |
 
-En **Inicio**, el apartado **Riegos pendientes** reúne los riegos atrasados y los previstos para hoy. Se puede registrar cada uno desde el propio aviso. Cuando se han completado todos, aparece el siguiente ejemplar que habrá que regar.
-
-En las capturas se han registrado dos ejemplares de *Epipremnum aureum*. Al **poto del salón** se le ha asignado una frecuencia de siete días y al **poto de la cocina**, una de cinco. Son valores de ejemplo que se pueden ajustar en cada ficha.
+En **Inicio**, el apartado **Riegos pendientes** reúne los riegos atrasados y los previstos para hoy. Cuando no queda ninguno pendiente, muestra cuál será el siguiente. En la colección de siete plantas que aparece en la captura, la próxima en recibir agua es **Lily**, el **29 de diciembre**.
 
 ### De la ficha al próximo riego
 
-El 24 de diciembre, el poto del salón aparece primero porque se regó por última vez el día 17. Al registrar el riego del día 24, su próxima fecha pasa al **31 de diciembre**. El poto de la cocina, previsto para el **25 de diciembre**, sube al primer puesto sin que se haya modificado su ficha.
+**Poison Ivy** y **Arwen** son las dos hiedras de la colección. Las ramas colgantes de la primera y las hojas de bordes claros de la segunda permiten distinguirlas de un vistazo.
 
-Si el poto del salón se hubiera regado el día 26, el siguiente aviso habría pasado al **2 de enero**. La aplicación cuenta los días desde la fecha en que se regó la planta.
+Ambas se regaron el **25 de diciembre** y tienen una frecuencia de siete días. La aplicación calcula el siguiente riego para el **1 de enero**. Si Arwen se riega finalmente el día 2, su próximo aviso pasará al día 9. La fecha de Poison Ivy se mantendrá sin cambios.
 
 ## Cómo registrar una planta
 
@@ -49,11 +47,14 @@ Para ello, se ha utilizado ChatGPT junto con un prompt diseñado para conservar 
 Si quieres crear tu propia colección de plantas pixeladas, puedes adjuntar una fotografía de cada ejemplar en ChatGPT y utilizar el siguiente prompt. Una vez generada la ilustración, podrás descargarla e incorporarla a la ficha correspondiente desde el apartado **Fotografía**.
 
 **Prompt**
+
+```text
 Convierte la planta de la fotografía en un icono de pixel art
 de 16 bits para un videojuego retro de jardinería.
 Conserva la silueta, las proporciones, los colores y los
 rasgos característicos de la planta original.
-*ESTILO ARTÍSTICO*
+
+ESTILO ARTÍSTICO
 - Pixel art de 16 bits.
 - Píxeles cuadrados claramente visibles.
 - Bordes escalonados.
@@ -62,20 +63,24 @@ rasgos característicos de la planta original.
 - Contornos verde bosque oscuro.
 - Sin degradados ni desenfoques.
 - Estética de videojuego retro acogedor.
-*MACETA*
+
+MACETA
 - Barro gris cálido con borde ancho y base estrecha.
 - Tierra oscura con pequeños detalles de perlita.
 - Debe ocupar aproximadamente un tercio de la altura total.
-*COMPOSICIÓN*
+
+COMPOSICIÓN
 - Vista frontal ligeramente elevada.
 - Planta completa y centrada.
 - Margen libre alrededor de la ilustración.
 - Elimina cualquier objeto ajeno a la planta.
 - Sin textos, sombras exteriores ni elementos decorativos.
-*FORMATO*
+
+FORMATO
 - PNG de 512 × 512 píxeles.
 - Fondo completamente transparente.
-- Diseño reconocible incluso a 80 × 80 píxeles.*
+- Diseño reconocible incluso a 80 × 80 píxeles.
+```
 
 ## Datos y copias de seguridad
 
@@ -83,7 +88,7 @@ Se ha utilizado **IndexedDB** para guardar las fichas y las fotografías en el n
 
 | Copia de seguridad | Importar copia |
 | :---: | :---: |
-| [<img src="referencias/copia.png" width="290" alt="Botones para exportar e importar la colección">](referencias/copia.png) | [<img src="referencias/importar.png" width="290" alt="Importación de una copia de dos plantas con opciones para añadir, reemplazar o cancelar">](referencias/importar.png) |
+| [<img src="referencias/copia.webp" width="290" alt="Botones para exportar e importar la colección">](referencias/copia.webp) | [<img src="referencias/importar.png" width="290" alt="Importación de una copia de siete plantas con opciones para añadir, reemplazar o cancelar">](referencias/importar.png) |
 
 **Los datos no se sincronizan entre dispositivos.** Si cambias de móvil, exporta la colección desde el navegador en el que guardaste tus plantas e importa la copia en el nuevo dispositivo.
 
@@ -98,7 +103,7 @@ Conviene conservar el archivo JSON en un lugar privado porque incluye las fotogr
 
 ## Dificultades y decisiones de diseño
 
-- **Dos plantas de la misma especie.** Se ha separado la identificación de cada ejemplar del nombre científico. Así, registrar el riego de un poto deja intactos los datos del otro.
+- **Dos plantas de la misma especie.** Se ha separado la identificación de cada ejemplar del nombre científico. Así, cada ejemplar conserva sus propias fechas de riego.
 - **Una fecha de partida incierta.** Se ha dejado el último riego como dato opcional. Si se desconoce, la aplicación espera al primer registro para calcular el próximo aviso.
 - **Fichas demasiado largas.** En las primeras pruebas con dos plantas, las fechas escritas en palabras y los botones en dos filas ocupaban buena parte de la pantalla. Se han abreviado las fechas y se ha reservado el botón más ancho para registrar el riego.
 - **El título y las baldas.** En el móvil, las letras se superponían a las macetas. Se ha colocado el título entre las dos baldas y se han ajustado las ilustraciones para que las seis plantas descansen sobre la madera.
