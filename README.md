@@ -125,6 +125,12 @@ Se ha revisado la interfaz en Chromium a 360, 390, 768 y 1280 píxeles de ancho.
 - [Instrucciones de trabajo para OpenCode](AGENTS.md)
 - [Historial de prompts y pruebas](prompts/)
 
+## Uso de IA
+
+He utilizado herramientas de inteligencia artificial para resolver dudas técnicas, revisar código, corregir errores y preparar la documentación.
+
+He definido los objetivos del proyecto, probado las soluciones propuestas y decidido qué cambios incorporar.
+
 ## Autoría
 
 **Erika Pinel Ortega · *Data Analyst***
